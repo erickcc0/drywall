@@ -1,0 +1,19 @@
+ESTRUCTURA - LANDING PAGE
+
+Para verla: abre index.html con internet (las fotos y animaciones se cargan en línea).
+
+index.html        contenido, dividido por secciones numeradas
+styles.css        diseño (colores al inicio del archivo)
+script.js         WhatsApp, slider, servicios, comparador, galería y animaciones
+assets/fonts/     letras Manrope e Inter
+assets/img/       antes y después, ícono e imagen para compartir
+
+Qué cambiar y dónde
+- Número de WhatsApp: script.js, constante WHATSAPP. Cambia también el número visible en index.html.
+- Mensajes de WhatsApp: el texto data-wa="..." de cada botón en index.html.
+- Colores: inicio de styles.css.
+- Fotos: reemplaza src y srcset en index.html por tus archivos de assets/img.
+- Vista previa al compartir: pon la dirección completa en og:image (index.html).
+
+Publicar en GitHub Pages: sube todo el contenido de esta carpeta y activa
+Settings > Pages > Deploy from a branch > main > / (root).

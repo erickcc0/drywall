@@ -1,0 +1,1377 @@
+<!doctype html>
+<html lang="es-PE">
+  <head>
+    <!-- ===== CONFIGURACIÓN BÁSICA Y SEO ===== -->
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>ESTRUCTURA | Drywall, ampliaciones y remodelaciones en Perú</title>
+    <meta
+      name="description"
+      content="Construcción en drywall, ampliaciones, cielos rasos y remodelaciones para viviendas, oficinas y locales comerciales en Perú. Cotiza por WhatsApp."
+    />
+    <meta name="theme-color" content="#111111" />
+    <!-- ===== VISTA PREVIA AL COMPARTIR =====
+     Al publicar, cambia assets/img/compartir.jpg por la dirección completa,
+     por ejemplo: https://tu-usuario.github.io/tu-repositorio/assets/img/compartir.jpg -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_PE" />
+    <meta property="og:site_name" content="ESTRUCTURA" />
+    <meta property="og:title" content="Transformamos espacios. Construimos posibilidades." />
+    <meta
+      property="og:description"
+      content="Construcción en drywall, ampliaciones, cielos rasos y remodelaciones para viviendas, oficinas y locales comerciales en Perú. Cotiza por WhatsApp."
+    />
+    <meta property="og:image" content="assets/img/compartir.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <!-- ===== ÍCONO, LETRAS Y ESTILOS ===== -->
+    <link rel="icon" href="assets/img/icono.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://images.pexels.com" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <!-- ===== ANIMACIONES: GSAP por CDN y funciones propias ===== -->
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+    <script defer src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/SplitText.min.js"></script>
+    <script defer src="script.js"></script>
+  </head>
+  <body>
+    <!-- ==================================================
+     ICONOS (Lucide Icons y logo oficial de WhatsApp)
+     ================================================== -->
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true">
+      <symbol
+        id="i-arrow-up-right"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M7 7h10v10" />
+        <path d="M7 17 17 7" />
+      </symbol>
+      <symbol
+        id="i-chevron-left"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="m15 18-6-6 6-6" />
+      </symbol>
+      <symbol
+        id="i-chevron-right"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="m9 18 6-6-6-6" />
+      </symbol>
+      <symbol
+        id="i-maximize-2"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M15 3h6v6" />
+        <path d="m21 3-7 7" />
+        <path d="m3 21 7-7" />
+        <path d="M9 21H3v-6" />
+      </symbol>
+      <symbol
+        id="i-message-circle"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719"
+        />
+      </symbol>
+      <symbol
+        id="i-move-horizontal"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="m18 8 4 4-4 4" />
+        <path d="M2 12h20" />
+        <path d="m6 8-4 4 4 4" />
+      </symbol>
+      <symbol
+        id="i-pause"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <rect x="14" y="3" width="5" height="18" rx="1" />
+        <rect x="5" y="3" width="5" height="18" rx="1" />
+      </symbol>
+      <symbol
+        id="i-pencil-ruler"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M13 7 8.7 2.7a2.41 2.41 0 0 0-3.4 0L2.7 5.3a2.41 2.41 0 0 0 0 3.4L7 13" />
+        <path d="m8 6 2-2" />
+        <path d="m18 16 2-2" />
+        <path d="m17 11 4.3 4.3c.94.94.94 2.46 0 3.4l-2.6 2.6c-.94.94-2.46.94-3.4 0L11 17" />
+        <path
+          d="M21.174 6.812a1 1 0 0 0-3.986-3.987L3.842 16.174a2 2 0 0 0-.5.83l-1.321 4.352a.5.5 0 0 0 .623.622l4.353-1.32a2 2 0 0 0 .83-.497z"
+        />
+        <path d="m15 5 4 4" />
+      </symbol>
+      <symbol
+        id="i-play"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M5 5a2 2 0 0 1 3.008-1.728l11.997 6.998a2 2 0 0 1 .003 3.458l-12 7A2 2 0 0 1 5 19z" />
+      </symbol>
+      <symbol
+        id="i-plus"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M5 12h14" />
+        <path d="M12 5v14" />
+      </symbol>
+      <symbol
+        id="i-ruler"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path
+          d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"
+        />
+        <path d="m14.5 12.5 2-2" />
+        <path d="m11.5 9.5 2-2" />
+        <path d="m8.5 6.5 2-2" />
+        <path d="m17.5 15.5 2-2" />
+      </symbol>
+      <symbol
+        id="i-scan"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M3 7V5a2 2 0 0 1 2-2h2" />
+        <path d="M17 3h2a2 2 0 0 1 2 2v2" />
+        <path d="M21 17v2a2 2 0 0 1-2 2h-2" />
+        <path d="M7 21H5a2 2 0 0 1-2-2v-2" />
+      </symbol>
+      <symbol id="i-whatsapp" viewBox="0 0 24 24" fill="currentColor">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+        />
+      </symbol>
+      <symbol
+        id="i-x"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.6"
+        stroke-linecap="round"
+        stroke-linejoin="round"
+      >
+        <path d="M18 6 6 18" />
+        <path d="m6 6 12 12" />
+      </symbol>
+    </svg>
+
+    <!-- ==================================================
+     1. HEADER
+     ================================================== -->
+    <header class="cabecera" id="cabecera">
+      <a class="logo" href="#inicio" aria-label="ESTRUCTURA, ir al inicio"
+        ><svg class="logo-simbolo" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 4h32v8H12v24H4z" fill="currentColor" />
+          <path class="logo-acento" d="M18 18h18v8H26v10h-8z" /></svg
+        ><span>ESTRUCTURA</span></a
+      >
+      <nav class="menu" id="menu" aria-label="Principal">
+        <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a
+        ><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas frecuentes</a
+        ><a
+          class="boton menu-boton"
+          href="https://wa.me/51992050831"
+          data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+          ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+          ><span>Cotizar proyecto</span></a
+        >
+      </nav>
+      <a
+        class="boton cabecera-boton"
+        href="https://wa.me/51992050831"
+        data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+        ><span>Cotizar proyecto</span></a
+      ><button
+        class="hamburguesa"
+        type="button"
+        aria-expanded="false"
+        aria-controls="menu"
+        aria-label="Abrir menú"
+      >
+        <span></span><span></span>
+      </button>
+    </header>
+    <main>
+      <!-- ==================================================
+     2. HERO PRINCIPAL (slider de tres fotografías)
+     ================================================== -->
+      <section class="hero" id="inicio">
+        <div class="hero-fotos">
+          <div class="hero-foto activa">
+            <img
+              src="https://images.pexels.com/photos/12277279/pexels-photo-12277279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/12277279/pexels-photo-12277279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/12277279/pexels-photo-12277279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/12277279/pexels-photo-12277279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/12277279/pexels-photo-12277279.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="100vw"
+              alt="Dormitorio moderno con techo iluminado y panel de madera"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </div>
+          <div class="hero-foto">
+            <img
+              src="https://images.pexels.com/photos/11427405/pexels-photo-11427405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/11427405/pexels-photo-11427405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/11427405/pexels-photo-11427405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/11427405/pexels-photo-11427405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/11427405/pexels-photo-11427405.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="100vw"
+              alt="Instalador cortando una placa de drywall en obra"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <div class="hero-foto">
+            <img
+              src="https://images.pexels.com/photos/36286295/pexels-photo-36286295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/36286295/pexels-photo-36286295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/36286295/pexels-photo-36286295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/36286295/pexels-photo-36286295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/36286295/pexels-photo-36286295.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="100vw"
+              alt="Recepción amplia con cielo raso oscuro y puntos de luz"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+        </div>
+        <div class="hero-montantes" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+        <div class="hero-texto">
+          <h1>
+            <span class="hero-linea">Transformamos espacios.</span>
+            <span class="hero-linea">Construimos <em>posibilidades.</em></span>
+          </h1>
+          <div class="hero-pie">
+            <p>
+              Especialistas en construcción en drywall, ampliaciones y remodelaciones para viviendas, oficinas
+              y locales comerciales.
+            </p>
+            <div class="hero-botones">
+              <a
+                class="boton"
+                href="https://wa.me/51992050831"
+                data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+                ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+                ><span>Cotizar por WhatsApp</span></a
+              ><a
+                class="boton boton-linea"
+                href="https://wa.me/51992050831"
+                data-wa="Hola, vi su página web y quisiera consultar sobre mi proyecto."
+                ><span>Consultar mi proyecto</span></a
+              >
+            </div>
+          </div>
+        </div>
+        <div class="hero-control">
+          <div class="hero-barras" role="group" aria-label="Fotografías de portada">
+            <button type="button" aria-label="Ver fotografía 1"><i></i></button
+            ><button type="button" aria-label="Ver fotografía 2"><i></i></button
+            ><button type="button" aria-label="Ver fotografía 3"><i></i></button>
+          </div>
+          <button class="hero-pausa" type="button" aria-label="Pausar fotografías">
+            <svg class="icono ico-pausa" aria-hidden="true"><use href="#i-pause"></use></svg
+            ><svg class="icono ico-play" aria-hidden="true"><use href="#i-play"></use></svg>
+          </button>
+        </div>
+      </section>
+
+      <!-- ==================================================
+     3. NOSOTROS
+     ================================================== -->
+      <section class="nosotros seccion" id="nosotros">
+        <h2 class="titulo" data-lineas>Cada detalle importa.</h2>
+        <div class="nosotros-foto nosotros-obra" data-revelar="abajo">
+          <img
+            src="https://images.pexels.com/photos/5493670/pexels-photo-5493670.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+            srcset="
+              https://images.pexels.com/photos/5493670/pexels-photo-5493670.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+              https://images.pexels.com/photos/5493670/pexels-photo-5493670.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+              https://images.pexels.com/photos/5493670/pexels-photo-5493670.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+              https://images.pexels.com/photos/5493670/pexels-photo-5493670.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+            "
+            sizes="(max-width: 900px) 70vw, 32vw"
+            alt="Instalador atornillando una placa a un perfil metálico"
+            loading="lazy"
+            decoding="async"
+            data-parallax
+          />
+        </div>
+        <div class="nosotros-texto">
+          <p class="entrada">
+            Un buen muro no se nota: se siente recto, firme y terminado. Trabajamos la estructura, las juntas
+            y la luz con el mismo cuidado, porque lo que queda detrás de la placa define lo que verás todos
+            los días.
+          </p>
+          <ul class="ventajas">
+            <li>
+              <svg class="icono" aria-hidden="true"><use href="#i-ruler"></use></svg>Acabados de precisión.
+            </li>
+            <li>
+              <svg class="icono" aria-hidden="true"><use href="#i-pencil-ruler"></use></svg>Soluciones
+              personalizadas.
+            </li>
+            <li>
+              <svg class="icono" aria-hidden="true"><use href="#i-scan"></use></svg>Optimización de espacios.
+            </li>
+            <li>
+              <svg class="icono" aria-hidden="true"><use href="#i-message-circle"></use></svg>Atención
+              directa.
+            </li>
+          </ul>
+        </div>
+        <div class="nosotros-foto nosotros-final" data-revelar="derecha">
+          <img
+            src="https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+            srcset="
+              https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+              https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+              https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+              https://images.pexels.com/photos/31737843/pexels-photo-31737843.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+            "
+            sizes="(max-width: 900px) 100vw, 62vw"
+            alt="Dormitorio terminado con cielo raso e iluminación indirecta"
+            loading="lazy"
+            decoding="async"
+            data-parallax
+          />
+        </div>
+        <svg class="cota" viewBox="0 0 600 24" preserveAspectRatio="none" aria-hidden="true">
+          <path d="M1 0v24M1 12h598M599 0v24" />
+        </svg>
+      </section>
+
+      <!-- ==================================================
+     4. SERVICIOS (selector interactivo; acordeón en celular)
+     ================================================== -->
+      <section class="servicios oscuro seccion" id="servicios">
+        <h2 class="titulo" data-lineas>Una estructura para cada necesidad.</h2>
+        <div class="servicios-cuerpo">
+          <div class="servicios-visor" aria-hidden="true">
+            <img
+              class="activa"
+              src="https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Dormitorio con muro oscuro y luz empotrada"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Instalador verificando el nivel de un tabique de drywall"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Cielo raso de placas en plena instalación"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Altillo ampliado con tragaluces y ambientes integrados"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Planta de oficinas con divisiones y cielo raso"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Sala con nichos iluminados y luz indirecta en el techo"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Colocación de aislamiento dentro de un muro"
+              loading="lazy"
+              decoding="async"
+            /><img
+              src="https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+              srcset="
+                https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+              "
+              sizes="(max-width: 900px) 1px, 46vw"
+              alt="Trabajador dando acabado a una pared blanca"
+              loading="lazy"
+              decoding="async"
+            />
+          </div>
+          <ul class="servicios-lista">
+            <!-- Servicio: Construcción de habitaciones -->
+            <li class="servicio abierto">
+              <h3>
+                <button type="button" aria-expanded="true" aria-controls="serv-0" id="serv-b0">
+                  <span>Construcción de habitaciones</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-0" role="region" aria-labelledby="serv-b0">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/29120693/pexels-photo-29120693.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Dormitorio con muro oscuro y luz empotrada"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Creamos dormitorios, estudios o cuartos de servicio con estructura metálica y placas de
+                    yeso. Dejamos previstos los puntos eléctricos, los vanos de puertas y los refuerzos antes
+                    de cerrar el muro.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar la construcción de una habitación en drywall."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Divisiones de ambientes -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-1" id="serv-b1">
+                  <span>Divisiones de ambientes</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-1" role="region" aria-labelledby="serv-b1">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/6473982/pexels-photo-6473982.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Instalador verificando el nivel de un tabique de drywall"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Separamos sala, oficina o depósito con tabiques livianos y bien nivelados. Es una forma
+                    ordenada de ganar un ambiente sin levantar muros de ladrillo.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar una división de ambientes en drywall."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Cielos rasos y falsos techos -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-2" id="serv-b2">
+                  <span>Cielos rasos y falsos techos</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-2" role="region" aria-labelledby="serv-b2">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/6474313/pexels-photo-6474313.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Cielo raso de placas en plena instalación"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Ocultamos vigas, tuberías y cables bajo una superficie limpia. Podemos integrar luz
+                    empotrada, bandejas e iluminación indirecta.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera solicitar una cotización para instalar un cielo raso."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Ampliaciones de viviendas -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-3" id="serv-b3">
+                  <span>Ampliaciones de viviendas</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-3" role="region" aria-labelledby="serv-b3">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/20290907/pexels-photo-20290907.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Altillo ampliado con tragaluces y ambientes integrados"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Aprovechamos azoteas, altillos y espacios sin uso con un sistema que pesa menos que la
+                    albañilería. Antes revisamos el soporte existente y los permisos que puedan corresponder.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, estoy interesado en realizar una ampliación de mi vivienda."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Remodelación de oficinas y locales -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-4" id="serv-b4">
+                  <span>Remodelación de oficinas y locales</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-4" role="region" aria-labelledby="serv-b4">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/40325299/pexels-photo-40325299.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Planta de oficinas con divisiones y cielo raso"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Reorganizamos el espacio según cómo trabaja tu equipo o circulan tus clientes. Coordinamos
+                    horarios y etapas para afectar lo menos posible tu operación.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar la remodelación de una oficina o local comercial."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Diseños decorativos en drywall -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-5" id="serv-b5">
+                  <span>Diseños decorativos en drywall</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-5" role="region" aria-labelledby="serv-b5">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/39134595/pexels-photo-39134595.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Sala con nichos iluminados y luz indirecta en el techo"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Nichos, repisas, muros con luz y paneles para televisor hechos a la medida de tu pared. El
+                    detalle que convierte una superficie plana en el centro del ambiente.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar un diseño decorativo en drywall."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Aislamiento acústico y térmico -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-6" id="serv-b6">
+                  <span>Aislamiento acústico y térmico</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-6" role="region" aria-labelledby="serv-b6">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/6124239/pexels-photo-6124239.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Colocación de aislamiento dentro de un muro"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Rellenamos la cavidad del muro con lana mineral o de vidrio y sellamos las juntas. El
+                    resultado depende de todo el conjunto, por eso definimos la solución según el ruido o la
+                    temperatura a controlar.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar aislamiento acústico o térmico para mi espacio."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+            <!-- Servicio: Reparaciones y acabados -->
+            <li class="servicio">
+              <h3>
+                <button type="button" aria-expanded="false" aria-controls="serv-7" id="serv-b7">
+                  <span>Reparaciones y acabados</span
+                  ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+                </button>
+              </h3>
+              <div class="desplegable" id="serv-7" role="region" aria-labelledby="serv-b7">
+                <div>
+                  <div class="servicio-foto">
+                    <img
+                      src="https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                      srcset="
+                        https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                        https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                        https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                        https://images.pexels.com/photos/5493658/pexels-photo-5493658.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                      "
+                      sizes="(max-width: 900px) 92vw, 1px"
+                      alt="Trabajador dando acabado a una pared blanca"
+                      loading="lazy"
+                      decoding="async"
+                    />
+                  </div>
+                  <p>
+                    Corregimos huecos, fisuras, juntas marcadas y placas dañadas por humedad, resolviendo
+                    primero la causa. Terminamos con masilla, lijado y superficie lista para pintar.
+                  </p>
+                  <a
+                    class="enlace"
+                    href="https://wa.me/51992050831"
+                    data-wa="Hola, quisiera cotizar una reparación o acabado en drywall."
+                    ><span>Cotizar este servicio</span
+                    ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+                  ></a>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ==================================================
+     5. ANTES Y DESPUÉS (comparador)
+     ================================================== -->
+      <section class="cambio seccion" id="antes-despues">
+        <div class="cabeza">
+          <h2 class="titulo" data-lineas>Espacios que se transforman.</h2>
+          <p>
+            Arrastra la línea y mira lo que hay detrás del acabado: perfiles, placas y luz planificada desde
+            el inicio.
+          </p>
+        </div>
+        <div class="comparador" id="comparador" style="--corte: 50%">
+          <img
+            src="assets/img/despues.webp"
+            srcset="assets/img/despues-960.webp 960w, assets/img/despues.webp 1920w"
+            sizes="100vw"
+            width="1920"
+            height="1200"
+            loading="lazy"
+            alt="Después: sala terminada con cielo raso iluminado, nicho y panel de listones"
+          /><img
+            class="comparador-antes"
+            src="assets/img/antes.webp"
+            srcset="assets/img/antes-960.webp 960w, assets/img/antes.webp 1920w"
+            sizes="100vw"
+            width="1920"
+            height="1200"
+            loading="lazy"
+            alt="Antes: el mismo ambiente en obra, con perfiles metálicos y placas"
+          /><span class="etiqueta etiqueta-antes">Antes</span
+          ><span class="etiqueta etiqueta-despues">Después</span>
+          <div class="comparador-linea" aria-hidden="true">
+            <span
+              ><svg class="icono" aria-hidden="true"><use href="#i-move-horizontal"></use></svg
+            ></span>
+          </div>
+          <input type="range" min="0" max="100" value="50" aria-label="Comparar antes y después" />
+        </div>
+        <div class="cambio-pie">
+          <p class="nota">Recreación digital de un mismo ambiente. No corresponde a una obra realizada.</p>
+          <a
+            class="boton"
+            href="https://wa.me/51992050831"
+            data-wa="Hola, vi su página web y quiero transformar mi espacio. ¿Me ayudan con una cotización?"
+            ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+            ><span>Quiero transformar mi espacio</span></a
+          >
+        </div>
+      </section>
+
+      <!-- ==================================================
+     6. GALERÍA DE PROYECTOS (con lightbox)
+     ================================================== -->
+      <section class="galeria oscuro seccion" id="proyectos">
+        <div class="cabeza">
+          <h2 class="titulo" data-lineas>Ideas para empezar tu proyecto.</h2>
+          <p>Imágenes de referencia para inspirarte. Elige una y conversemos cómo adaptarla a tu espacio.</p>
+        </div>
+        <div class="filtros" role="group" aria-label="Filtrar por categoría">
+          <button type="button" data-filtro="todos" aria-pressed="true">Todo</button
+          ><button type="button" data-filtro="viviendas" aria-pressed="false">Viviendas</button
+          ><button type="button" data-filtro="oficinas" aria-pressed="false">Oficinas</button
+          ><button type="button" data-filtro="cielos" aria-pressed="false">Cielos rasos</button
+          ><button type="button" data-filtro="decoracion" aria-pressed="false">Decoración</button
+          ><button type="button" data-filtro="locales" aria-pressed="false">Locales comerciales</button>
+        </div>
+        <div class="mosaico">
+          <!-- Idea: Sala de doble altura -->
+          <figure class="pieza pieza-a" data-categoria="viviendas">
+            <button
+              type="button"
+              data-titulo="Sala de doble altura"
+              data-categoria-nombre="Viviendas"
+              data-texto="Muros limpios y altos que dejan entrar la luz."
+              aria-label="Ampliar: Sala de doble altura"
+            >
+              <img
+                src="https://images.pexels.com/photos/31804342/pexels-photo-31804342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/31804342/pexels-photo-31804342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/31804342/pexels-photo-31804342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/31804342/pexels-photo-31804342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/31804342/pexels-photo-31804342.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Sala de doble altura"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Sala de doble altura</span><span>Viviendas</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <!-- Idea: Oficina con divisiones de vidrio -->
+          <figure class="pieza pieza-b" data-categoria="oficinas">
+            <button
+              type="button"
+              data-titulo="Oficina con divisiones de vidrio"
+              data-categoria-nombre="Oficinas"
+              data-texto="Techo modular y pasillos abiertos que dejan pasar la luz."
+              aria-label="Ampliar: Oficina con divisiones de vidrio"
+            >
+              <img
+                src="https://images.pexels.com/photos/5511093/pexels-photo-5511093.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/5511093/pexels-photo-5511093.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/5511093/pexels-photo-5511093.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/5511093/pexels-photo-5511093.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/5511093/pexels-photo-5511093.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Oficina con divisiones de vidrio"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Oficina con divisiones de vidrio</span><span>Oficinas</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <!-- Idea: Techo con aberturas circulares -->
+          <figure class="pieza pieza-c" data-categoria="cielos">
+            <button
+              type="button"
+              data-titulo="Techo con aberturas circulares"
+              data-categoria-nombre="Cielos rasos"
+              data-texto="La geometría y la luz natural hacen de lámpara."
+              aria-label="Ampliar: Techo con aberturas circulares"
+            >
+              <img
+                src="https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/6333740/pexels-photo-6333740.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Techo con aberturas circulares"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Techo con aberturas circulares</span
+                ><span>Cielos rasos</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <!-- Idea: Encuentro de luz y madera -->
+          <figure class="pieza pieza-d" data-categoria="decoracion">
+            <button
+              type="button"
+              data-titulo="Encuentro de luz y madera"
+              data-categoria-nombre="Decoración"
+              data-texto="Moldura, luz empotrada y panel cálido en una sola esquina."
+              aria-label="Ampliar: Encuentro de luz y madera"
+            >
+              <img
+                src="https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/15895800/pexels-photo-15895800.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Encuentro de luz y madera"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Encuentro de luz y madera</span><span>Decoración</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <!-- Idea: Dormitorio con muro de acento -->
+          <figure class="pieza pieza-e" data-categoria="viviendas">
+            <button
+              type="button"
+              data-titulo="Dormitorio con muro de acento"
+              data-categoria-nombre="Viviendas"
+              data-texto="Panelado verde que enmarca la cama."
+              aria-label="Ampliar: Dormitorio con muro de acento"
+            >
+              <img
+                src="https://images.pexels.com/photos/30725672/pexels-photo-30725672.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/30725672/pexels-photo-30725672.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/30725672/pexels-photo-30725672.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/30725672/pexels-photo-30725672.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/30725672/pexels-photo-30725672.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Dormitorio con muro de acento"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Dormitorio con muro de acento</span><span>Viviendas</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <!-- Idea: Restaurante de gran altura -->
+          <figure class="pieza pieza-f" data-categoria="locales">
+            <button
+              type="button"
+              data-titulo="Restaurante de gran altura"
+              data-categoria-nombre="Locales comerciales"
+              data-texto="Iluminación protagonista para un local con vista."
+              aria-label="Ampliar: Restaurante de gran altura"
+            >
+              <img
+                src="https://images.pexels.com/photos/7908642/pexels-photo-7908642.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+                srcset="
+                  https://images.pexels.com/photos/7908642/pexels-photo-7908642.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+                  https://images.pexels.com/photos/7908642/pexels-photo-7908642.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+                  https://images.pexels.com/photos/7908642/pexels-photo-7908642.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+                  https://images.pexels.com/photos/7908642/pexels-photo-7908642.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+                "
+                sizes="(max-width: 760px) 92vw, 50vw"
+                alt="Restaurante de gran altura"
+                loading="lazy"
+                decoding="async"
+              /><span class="pieza-info"
+                ><span class="pieza-titulo">Restaurante de gran altura</span
+                ><span>Locales comerciales</span></span
+              ><svg class="icono pieza-ampliar" aria-hidden="true"><use href="#i-maximize-2"></use></svg>
+            </button>
+          </figure>
+          <div class="mosaico-nota">
+            <p>¿Guardaste una foto que te gusta?</p>
+            <a
+              class="enlace"
+              href="https://wa.me/51992050831"
+              data-wa="Hola, tengo una foto de referencia y quisiera cotizar algo parecido."
+              ><span>Envíanosla por WhatsApp</span
+              ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+            ></a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+     7. PROCESO DE TRABAJO (línea de tiempo)
+     ================================================== -->
+      <section class="proceso seccion" id="proceso">
+        <h2 class="titulo" data-lineas>De la idea al último acabado.</h2>
+        <div class="linea-tiempo">
+          <div class="linea-base" aria-hidden="true"><i></i></div>
+          <ol>
+            <li class="paso">
+              <span class="paso-num">01</span>
+              <h3>Cuéntanos tu idea.</h3>
+              <p>Escríbenos por WhatsApp con fotos, medidas aproximadas y lo que quieres lograr.</p>
+            </li>
+            <li class="paso">
+              <span class="paso-num">02</span>
+              <h3>Evaluamos tu espacio.</h3>
+              <p>Revisamos medidas, soporte, instalaciones y humedad para proponer el sistema adecuado.</p>
+            </li>
+            <li class="paso">
+              <span class="paso-num">03</span>
+              <h3>Preparamos tu cotización.</h3>
+              <p>Recibes el alcance, los materiales y el plazo por escrito, para decidir con claridad.</p>
+            </li>
+            <li class="paso">
+              <span class="paso-num">04</span>
+              <h3>Ejecutamos tu proyecto.</h3>
+              <p>Montamos la estructura, cerramos, damos acabado y revisamos el resultado contigo.</p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- ==================================================
+     8. PREGUNTAS FRECUENTES
+     ================================================== -->
+      <section class="preguntas seccion" id="preguntas">
+        <div class="preguntas-cabeza">
+          <h2 class="titulo" data-lineas>Preguntas frecuentes.</h2>
+          <p>Si tu caso es distinto, cuéntanoslo y lo revisamos contigo.</p>
+          <a
+            class="enlace"
+            href="https://wa.me/51992050831"
+            data-wa="Hola, vi su página web y tengo una consulta sobre drywall."
+            ><span>Hacer una consulta</span
+            ><svg class="icono" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg
+          ></a>
+        </div>
+        <div class="preguntas-lista">
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-0" id="faq-b0">
+                <span>¿Cuánto cuesta construir en drywall?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-0" role="region" aria-labelledby="faq-b0">
+              <div>
+                <p>
+                  Depende de los metros cuadrados, la altura, el tipo de placa, el aislamiento, las
+                  instalaciones y el nivel de acabado. Un tabique simple no cuesta lo mismo que un muro
+                  acústico o un cielo raso con luz indirecta.
+                </p>
+                <p>
+                  Por eso no publicamos un precio único: con fotos y medidas podemos orientarte, y la
+                  cotización final se define al evaluar el espacio.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-1" id="faq-b1">
+                <span>¿Cuánto demora una instalación?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-1" role="region" aria-labelledby="faq-b1">
+              <div>
+                <p>
+                  Suele ser más rápida que la albañilería, porque el sistema se monta en seco. Aun así, la
+                  masilla necesita secar entre capas antes de lijar y pintar, y ese tiempo no conviene
+                  recortarlo.
+                </p>
+                <p>
+                  El plazo depende del área, las instalaciones y el acabado. Te lo indicamos en la cotización.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-2" id="faq-b2">
+                <span>¿Se puede construir una habitación en una azotea?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-2" role="region" aria-labelledby="faq-b2">
+              <div>
+                <p>
+                  Sí, en muchos casos. El sistema pesa bastante menos que el ladrillo, pero igual hay que
+                  comprobar que la losa y la estructura existente soporten la ampliación. Si hay dudas, debe
+                  revisarlo un ingeniero estructural.
+                </p>
+                <p>
+                  En exteriores se usan placas aptas para intemperie, como el fibrocemento, junto con
+                  impermeabilización, buena cobertura y anclajes contra el viento. También conviene consultar
+                  en tu municipalidad si necesitas licencia.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-3" id="faq-b3">
+                <span>¿El drywall permite aislamiento acústico?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-3" role="region" aria-labelledby="faq-b3">
+              <div>
+                <p>
+                  Sí. Se logra combinando lana mineral o de vidrio en la cavidad, doble placa cuando hace
+                  falta y sellado en los bordes. Una placa sola, sin relleno, aísla poco.
+                </p>
+                <p>
+                  Ningún muro elimina el ruido por completo: el sonido también pasa por puertas, ventanas,
+                  techo y piso. Por eso evaluamos el ambiente completo antes de recomendar una solución.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-4" id="faq-b4">
+                <span>¿Se pueden instalar televisores o repisas?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-4" role="region" aria-labelledby="faq-b4">
+              <div>
+                <p>
+                  Sí, siempre que el peso se apoye donde corresponde. Lo ideal es definir la ubicación antes
+                  de cerrar el muro para colocar refuerzos internos.
+                </p>
+                <p>
+                  En un muro ya terminado se puede fijar a los perfiles metálicos o usar anclajes específicos,
+                  respetando la carga que indica su fabricante. Para objetos pesados recomendamos agregar un
+                  refuerzo.
+                </p>
+              </div>
+            </div>
+          </div>
+          <div class="pregunta">
+            <h3>
+              <button type="button" aria-expanded="false" aria-controls="faq-5" id="faq-b5">
+                <span>¿Cómo solicito una cotización?</span
+                ><svg class="icono" aria-hidden="true"><use href="#i-plus"></use></svg>
+              </button>
+            </h3>
+            <div class="desplegable" id="faq-5" role="region" aria-labelledby="faq-b5">
+              <div>
+                <p>
+                  Escríbenos por WhatsApp al 992 050 831. Envíanos fotos del espacio, medidas aproximadas, tu
+                  distrito y una idea de lo que buscas.
+                </p>
+                <p>Con eso te hacemos las primeras preguntas y coordinamos la evaluación.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================================================
+     9. CONTACTO FINAL
+     ================================================== -->
+      <section class="contacto" id="contacto">
+        <div class="contacto-foto">
+          <img
+            src="https://images.pexels.com/photos/34992759/pexels-photo-34992759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100"
+            srcset="
+              https://images.pexels.com/photos/34992759/pexels-photo-34992759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=640   640w,
+              https://images.pexels.com/photos/34992759/pexels-photo-34992759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1100 1100w,
+              https://images.pexels.com/photos/34992759/pexels-photo-34992759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=1700 1700w,
+              https://images.pexels.com/photos/34992759/pexels-photo-34992759.jpeg?auto=compress&amp;cs=tinysrgb&amp;w=2400 2400w
+            "
+            sizes="100vw"
+            alt="Sala moderna terminada con bandeja de luz en el techo"
+            loading="lazy"
+            decoding="async"
+            data-parallax
+          />
+        </div>
+        <div class="contacto-texto">
+          <h2 data-lineas>Tu próximo espacio empieza aquí.</h2>
+          <a
+            class="boton boton-grande"
+            href="https://wa.me/51992050831"
+            data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+            ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+            ><span>Hablemos por WhatsApp</span></a
+          ><a
+            class="contacto-numero"
+            href="https://wa.me/51992050831"
+            data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+            ><span>992 050 831</span></a
+          >
+        </div>
+      </section>
+    </main>
+
+    <!-- ==================================================
+     10. FOOTER
+     ================================================== -->
+    <footer class="pie oscuro">
+      <a class="logo" href="#inicio" aria-label="ESTRUCTURA, volver al inicio"
+        ><svg class="logo-simbolo" viewBox="0 0 40 40" aria-hidden="true">
+          <path d="M4 4h32v8H12v24H4z" fill="currentColor" />
+          <path class="logo-acento" d="M18 18h18v8H26v10h-8z" /></svg
+        ><span>ESTRUCTURA</span></a
+      >
+      <nav aria-label="Pie de página">
+        <h2>Navegación</h2>
+        <a href="#inicio">Inicio</a><a href="#servicios">Servicios</a><a href="#proyectos">Proyectos</a
+        ><a href="#nosotros">Nosotros</a><a href="#preguntas">Preguntas frecuentes</a>
+      </nav>
+      <div>
+        <h2>Servicios</h2>
+        <a href="#servicios" data-servicio="0">Construcción de habitaciones</a
+        ><a href="#servicios" data-servicio="1">Divisiones de ambientes</a
+        ><a href="#servicios" data-servicio="2">Cielos rasos y falsos techos</a
+        ><a href="#servicios" data-servicio="3">Ampliaciones de viviendas</a
+        ><a href="#servicios" data-servicio="4">Remodelación de oficinas y locales</a
+        ><a href="#servicios" data-servicio="5">Diseños decorativos en drywall</a
+        ><a href="#servicios" data-servicio="6">Aislamiento acústico y térmico</a
+        ><a href="#servicios" data-servicio="7">Reparaciones y acabados</a>
+      </div>
+      <div>
+        <h2>WhatsApp</h2>
+        <a
+          class="pie-numero"
+          href="https://wa.me/51992050831"
+          data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+          ><span>992 050 831</span></a
+        >
+        <p>Cotizaciones para viviendas, oficinas y locales comerciales en Perú.</p>
+      </div>
+      <p class="pie-legal">
+        <span>© <span id="anio">2026</span> ESTRUCTURA</span
+        ><span
+          >Fotografías de referencia:
+          <a href="https://www.pexels.com/license/" target="_blank" rel="noopener">Pexels</a>. No representan
+          obras realizadas por la empresa.</span
+        >
+      </p>
+    </footer>
+
+    <!-- ==================================================
+     BOTÓN FLOTANTE DE WHATSAPP
+     ================================================== -->
+    <a
+      class="flotante"
+      href="https://wa.me/51992050831"
+      data-wa="Hola, vi su página web y quisiera cotizar una construcción en drywall."
+      aria-label="Cotizar por WhatsApp"
+      ><span class="flotante-globo">¿Cotizamos tu proyecto?</span
+      ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+    ></a>
+
+    <!-- ==================================================
+     LIGHTBOX DE LA GALERÍA
+     ================================================== -->
+    <dialog class="visor" id="visor" aria-labelledby="visor-titulo">
+      <button class="visor-cerrar" type="button" aria-label="Cerrar">
+        <svg class="icono" aria-hidden="true"><use href="#i-x"></use></svg></button
+      ><button class="visor-mover visor-antes" type="button" aria-label="Imagen anterior">
+        <svg class="icono" aria-hidden="true"><use href="#i-chevron-left"></use></svg>
+      </button>
+      <figure>
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" alt="" />
+        <figcaption>
+          <div>
+            <h2 id="visor-titulo"></h2>
+            <p></p>
+          </div>
+          <a
+            class="boton"
+            href="https://wa.me/51992050831"
+            data-wa="Hola, vi uno de sus proyectos y quisiera realizar algo similar."
+            ><svg class="icono" aria-hidden="true"><use href="#i-whatsapp"></use></svg
+            ><span>Quiero algo similar</span></a
+          >
+        </figcaption>
+      </figure>
+      <button class="visor-mover visor-despues" type="button" aria-label="Imagen siguiente">
+        <svg class="icono" aria-hidden="true"><use href="#i-chevron-right"></use></svg>
+      </button>
+    </dialog>
+  </body>
+</html>
